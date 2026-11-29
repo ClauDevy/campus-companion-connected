@@ -1,7 +1,7 @@
 # Campus Companion (Connected Campus Hub) - DCIT 26 Finals Practical Laboratory Examination
 
 **Group name:** GROUPNAME (replace with your group name)
-**GitHub repository URL:** https://github.com/GITHUB-USERNAME/REPO-NAME (replace after pushing)
+**GitHub repository URL:** https://github.com/ClauDevy/campus-companion-connected
 
 ## Group roster and contribution map
 
