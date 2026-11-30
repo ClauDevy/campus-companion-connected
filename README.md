@@ -47,6 +47,4 @@ Campus Companion is a connected campus hub built with Flutter and Dart for the D
 
 ## Notes
 
-- The community profiles come from the Random User Generator and are synthetic sample data, not real people.
-- Lab code was reused and adapted, as the open-resource policy allows.
 - Screenshots are in the `evidence/` folder.
